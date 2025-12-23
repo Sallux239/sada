@@ -1,0 +1,54 @@
+/* Навигация */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(29, 29, 29, 0.95);
+  backdrop-filter: blur(10px);
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  padding: 1rem 2rem;
+  gap: 2rem;
+  margin: 0;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto; 
+}
+
+.nav-link {
+  color: #FFDCB7;
+  text-decoration: none;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #FF8924;
+}
+
+.nav-home img {
+  height: 80px;
+}
+
+.nav-profile .nav-link {
+  border: 3px solid #FFDCB7;
+  border-radius: 20px;
+  padding: 0.5rem 2rem;
+}
+
+.nav-profile .nav-link:hover {
+  color: #1D1D1D;
+  background-color: #FF8924;
+  border-color: #FF8924;
+}
